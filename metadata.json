@@ -1,0 +1,7 @@
+{
+  "name": "TextScan AI",
+  "description": "Scan and convert handwritten or printed text from images into digital text using advanced AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
